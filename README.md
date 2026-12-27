@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  B.Tech Information Technology student at Rajalakshmi Engineering College, Chennai, India.<br>
+  B.Tech Information Technology student at Rajalakshmi Engineering College , Chennai, India.<br>
   I build web apps with Java, React and Node.js: online stores for real clients, platforms for my college clubs, and the wiki for an iGEM gold-medal team.
 </p>
 
